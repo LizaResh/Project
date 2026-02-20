@@ -1,0 +1,48 @@
+.header-contacts {
+    position: absolute;
+    right: 0;
+    left: 0;
+    top: 88px;
+    bottom: 0;
+    z-index: 5;
+    padding: 36px 30px;
+    width: 100%;
+    height: 100vh;
+    background-color: #FBFBFB;
+    //transform: translateY(-100%);
+    transition: visibility 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+
+    &--open {
+        //transform: none;
+        visibility: visible;
+        opacity: 1;
+        transition: visibility 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    &__link {
+        padding: 25px;
+        border: 1px solid #000;
+        border-radius: 25px;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+
+    .hero-btn {
+        justify-content: center;
+        margin-left: 0;
+        padding: 25px;
+        border: none !important;
+    }
+}

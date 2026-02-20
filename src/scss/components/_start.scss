@@ -1,0 +1,91 @@
+.start {
+    padding: 120px 0;
+
+    @include minitablet {
+        padding: 100px 0;
+    }
+
+    &__container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        align-items: flex-start;
+        justify-content: start;
+
+        @include tablet {
+            grid-template-columns: 1fr;
+            gap: 28px;
+        }
+    }
+
+    &__title {
+        margin-bottom: 22px;
+        letter-spacing: -4px;
+
+        @include minitablet {
+            margin-bottom: 16px;
+            letter-spacing: -2px;
+            text-align: center;
+        }
+    }
+
+    &__descr {
+        margin: 0;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: -0.5px;
+        color: rgba($color: #000, $alpha: 0.6);
+
+        @include minitablet {
+            text-align: center;
+        }
+
+        @include mobile {
+            font-size: 14px;
+            line-height: 140%;
+        }
+    }
+
+    &__form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px 20px;
+
+        @include desktop {
+            gap: 12px;
+        }
+    }
+
+    &__input, &__btn {
+        flex: 1 0 auto;
+        padding: 25px 28px;
+        border: 1px solid rgba($color: #000, $alpha: 0.2);
+        border-radius: 25px;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 100%;
+        color: rgba($color: #000, $alpha: 0.4);
+        outline: none;
+        width: calc((100% - 20px) / 2);
+
+        @include desktop {
+            padding: 24px;
+        }
+
+        @include mobile {
+            font-size: 16px;
+            width: 100%;
+        }
+
+        &::placeholder {
+            color: rgba($color: #000, $alpha: 0.4);
+        }
+    }
+
+    &__btn {
+        border: none;
+        color: #fff;
+        background-color: #FB2D2D;
+    }
+}

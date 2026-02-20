@@ -1,0 +1,46 @@
+.text {
+    padding-bottom: 100px;
+    
+    &__container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__title {
+        margin-bottom: 12px;
+
+        @include mobile {
+            margin-bottom: 16px;
+        }
+    }
+
+    &__descr {
+        margin: 0;
+        font-family: 'Manrope';
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 140%;
+        text-align: center;
+        color: rgba($color: #000, $alpha: 0.6);
+
+        @include tablet {
+            font-size: 16px;
+        }
+
+        @include mobile {
+            font-size: 14px;
+            letter-spacing: -1px;
+        }
+
+        &:not(:last-child) {
+            margin-bottom: 15px;
+        }
+
+        &:last-child {
+            @include mobile {
+                display: none;
+            }
+        }
+    }
+}

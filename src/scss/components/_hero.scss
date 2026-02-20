@@ -1,0 +1,302 @@
+.hero {
+    position: relative;
+    padding: 70px 0 102px 0;
+
+    @include mobile {
+        padding: 28px 0 90px 0;
+    }
+
+    &__img {
+        position: absolute;
+        top: -156px;
+        left: 0;
+        z-index: 0;
+        bottom: 0;
+        width: 100%;
+        height: calc(100% + 156px);
+
+        @include minitablet {
+            top: -88px;
+            height: calc(100% + 88px);
+        }
+
+        img {
+            height: 100%;
+            width: 100%;
+        }
+    }
+
+    &__container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+
+        @include minitablet {
+            flex-direction: column;
+        }
+
+        @include mobile {
+            gap: 32px;
+        }
+    }
+
+    &__left {
+        width: 37%;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: -50px;
+        z-index: 3;
+
+        @include tablet {
+            margin-right: -30px;
+            width: 35%;
+        }
+
+        @include minitablet {
+            margin-right: 0;
+            width: 100%;
+        }
+    }
+
+    &__block {
+        width: 367px;
+        height: 388px;
+        background-color: #B9B8B8;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        transform: rotate(-15deg);
+        transform-origin: center center;
+
+        @include desktop {
+            width: 294px;
+            height: 311px;
+        }
+
+        @include tablet {
+            height: 256px;
+            width: 242px;
+        }
+
+        @include mobile {
+            position: relative;
+            top: -10px;
+        }
+
+        span {
+            font-weight: 800;
+            font-size: 50px;
+            line-height: 46px;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+            text-align: center;
+            color: #000;
+            letter-spacing: -1px;
+            transform: rotate(0deg);
+
+            @include desktop {
+                font-size: 42px;
+                line-height: 40px;
+            }
+
+            @include tablet {
+                font-size: 33px;
+                line-height: 30.3px;
+            }
+        }
+    }
+
+    &__content {
+        position: relative;
+        z-index: 2;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    &__title {
+        margin-bottom: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        @include minitablet {
+            display: none;
+            margin-bottom: 0;
+        }
+
+        &--mobile {
+            display: none;
+
+            @include minitablet {
+                display: flex;
+            }
+        }
+    }
+
+    &__title-line {
+        position: relative;
+        z-index: 1;
+        position: relative;
+        display: inline-block;
+        align-self: flex-start;
+        line-height: 1;
+        letter-spacing: -3px;
+        text-transform: uppercase;
+        color: #fff;
+        background-color: #FB2D2D;
+        white-space: nowrap;
+
+        &--1 {
+            z-index: 2;
+            margin-bottom: 0px;
+            margin-right: 102px;
+            padding: 27px 41px 0 29px;
+
+            @media (max-width: 1300px) {
+                margin-right: 80px;
+            }
+
+            @include desktop {
+                margin-right: 70px;
+            }
+
+            @include tablet {
+                margin-right: 46px;
+                padding: 13px 16px 0 16px;
+                letter-spacing: -2px;
+            }
+
+            &::before {
+                content: '';
+                position: absolute;
+                bottom: -42px;
+                left: 0;
+                right: 0;
+                z-index: 0;
+                height: 42px;
+                width: 100%;
+                background-color: #FB2D2D;
+
+                @include desktop {
+                    bottom: -30px;
+                    height: 30px;
+                }
+
+                @include tablet {
+                    bottom: -12px;
+                    height: 12px;
+                }
+            }
+        }
+
+        &--2 {
+            z-index: 2;
+            align-self: flex-end;
+            padding: 0 36px 24px 40px;
+
+            @include tablet {
+                padding: 0 15px 11px 18px;
+            }
+
+            &::before {
+                content: '';
+                position: absolute;
+                //top: -20px;
+                top: -5px;
+                left: 0;
+                right: 0;
+                z-index: -1;
+                //height: 20px;
+                height: 5px;
+                width: 100%;
+                background-color: #FB2D2D;
+            }
+        }
+
+        span {
+            position: relative;
+            z-index: 10;
+        }
+    }
+
+    &__card {
+        margin-bottom: 24px;
+        margin-left: 180px;
+        margin-top: 2px;
+        padding: 16px 0 16px 24px;
+        border-left: 1px solid rgba(0, 0, 0, 0.3);
+
+        @include desktop {
+            margin-left: 100px;
+        }
+
+        @include minitablet {
+            margin-left: 0;
+        }
+
+        @include mobile {
+            margin-bottom: 16px;
+        }
+    }
+
+    &__desc {
+        margin: 0;
+        font-family: 'Manrope';
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 140%;
+        letter-spacing: -1px;
+        color: rgba($color: #000, $alpha: 0.4);
+        max-width: 295px;
+
+        @include mobile {
+            font-size: 16px;
+        }
+
+        strong {
+            color: #000;
+            font-weight: 700;
+        }
+    }
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #FB2D2D;
+    color: #fff;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: -1px;
+    text-align: center;
+    margin-left: 190px;
+    padding: 25px 66px;
+    border-radius: 25px;
+
+    @include desktop {
+        margin-left: 100px;
+    }
+
+    @include minitablet {
+        margin-left: 0;
+    }
+
+    @include mobile {
+        justify-content: center;
+        padding: 25px;
+        width: 100%;
+    }
+
+    &__icon {
+        width: 24px;
+        height: 24px;
+    }
+}

@@ -1,0 +1,117 @@
+.why {
+    padding: 50px 0 120px 0;
+
+    @include mobile {
+        padding: 40px 0 100px 0;
+    }
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__title {
+        margin-bottom: 36px;
+        max-width: 774px;
+        text-align: center;
+
+        @include tablet {
+            margin-bottom: 30px;
+        }
+
+        @include mobile {
+            margin-bottom: 24px;
+        }
+    }
+
+    &__wrap {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        width: 100%;
+
+        @include minitablet {
+            grid-template-columns: 1fr;
+        }
+
+        @include mobile {
+            gap: 12px;
+        }
+    }
+}
+
+.why-block {
+    padding: 35px 55px 32px 40px;
+    border: 1px solid #FCFBFD;
+    border-radius: 30px;
+    background-color: #FCFBFD;
+
+    @include tablet {
+        padding: 30px 40px 30px 30px;
+    }
+
+    @include mobile {
+        padding: 24px 29px 24px 24px;
+    }
+
+    &__top {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 13px;
+
+        @include mobile {
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+    }
+
+    &__title, &__count {
+        margin: 0;
+        font-family: 'autoradiographic';
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 100%;
+        letter-spacing: -1px;
+        text-transform: uppercase;
+
+        @include tablet {
+            font-size: 24px;
+        }
+
+        @include mobile {
+            font-size: 18px;
+        }
+    }
+
+    &__count {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        width: 47px;
+        height: 47px;
+        min-width: 47px;
+        border: 1px solid rgba(#000, 0.1);
+        border-radius: 50%;
+    }
+
+    &__descr {
+        margin: 0;
+        font-family: 'Manrope';
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 140%;
+        color: rgba($color: #000, $alpha: 0.6);
+
+        @include tablet {
+            font-size: 16px;
+        }
+
+        @include mobile {
+            font-size: 14px;
+            letter-spacing: -1px;
+        }
+    }
+}
